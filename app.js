@@ -25,7 +25,8 @@ const tracks = [
   {title:'Paws Off, Stay Close',file:'Paws Off, Stay Close.mp3',cover:'MeowZone - Paws Off, Stay Close.png',group:'Modo gato'},
   {title:'Double Trouble',file:'MeowZone - Double Trouble.mp3',cover:'MeowZone - Double Trouble v5.png',group:'Esenciales'},
   {title:'Purranormal Activity',file:'PURRANORMAL ACTIVITY.mp3',cover:'Purranormal Halloween Special.png',group:'Aventuras'},
-  {title:'Seven Seas, Nine Lives',file:'Seven Seas, Nine Lives.mp3',cover:'MeowZone - Seven Seas, Nine Lives v3.png',group:'Aventuras'}
+  {title:'Seven Seas, Nine Lives',file:'Seven Seas, Nine Lives.mp3',cover:'MeowZone - Seven Seas, Nine Lives v3.png',group:'Aventuras'},
+  {title:'By Heart',file:'By Heart (United Cut 5m20s).mp3',cover:'MeowZone - By Heart - Batalla panoramica v5.png',group:'Aventuras'}
 ];
 const coverPath = name => 'Art/Covers/' + encodeURIComponent(name);
 const songPath = name => 'Songs/' + encodeURIComponent(name);

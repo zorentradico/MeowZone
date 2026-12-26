@@ -169,7 +169,12 @@ if (gallery) {
     ['Taeo','Art/Portraits/Taeo.png'],
     ['Siwoo','Art/Portraits/Siwoo.png'],
     ['Escenario 1','Art/Live Stage 1.png'],['Escenario 2','Art/Live Stage 2.png'],
-    ['MeowZone IRL','Art/IRL MeowZone.png']
+    ['MeowZone IRL','Art/IRL MeowZone.png'],
+    ["Jinu – Estampa japonesa","Art/MeowZone - Jinu - Estampa japonesa.png"],
+    ["Taeo – Estampa japonesa","Art/MeowZone - Taeo - Estampa japonesa v2.png"],
+    ["Siwoo – Estampa japonesa","Art/MeowZone - Siwoo - Estampa japonesa.png"],
+    ["Rainbow Cats – Fiesta panorámica","Art/MeowZone - Rainbow Cats - Fiesta panoramica.png"],
+    ["Dust Dragon – Batalla panorámica","Art/MeowZone - Dust Dragon - Batalla panoramica.png"]
   ];
   const items = [...extras.map(([name,path])=>({name,path,type:'Arte'})),...tracks.map(t=>({name:t.title,path:coverPath(t.cover),type:'Portada',link:meowSongUrl(t)}))];
   function showGallery(filter) {
