@@ -28,7 +28,8 @@ const tracks = [
   {title:'Seven Seas, Nine Lives',file:'Seven Seas, Nine Lives.mp3',cover:'MeowZone - Seven Seas, Nine Lives v3.png',group:'Aventuras'},
   {title:'By Heart',file:'By Heart (United Cut 5m20s).mp3',cover:'MeowZone - By Heart - Batalla panoramica v5.png',group:'Aventuras'}
 ];
-const coverPath = name => 'Art/Covers/' + encodeURIComponent(name);
+const panoramicCovers = new Set(["Updated MeowZone Main.png", "MeowZone Origins.png", "MeowZone - Respawn.png", "MeowZone Birthday Queen.png", "TimeJump! MeoZone.png", "MeowZone Paws Up Tomorrow.png", "MeowZone - Global Cat-astrophe.png", "MeowZone Catnip Heist.png", "MeowZone Crimson Menace.png", "MeowZone - Dust Dragon.png", "MeowZone - Infinity Box.png", "Cats.exe V2.png", "MeowZone LOAF.png", "MeowZone Zoomies.png", "MeowZone Personal Space.png", "Rainbow Cats.png", "Unsupervised cats.png", "MeowZone - Feline Instinct.jpg", "MeowZone - Door is Closed.png", "MeowZone - The Floor Can Wait.png", "MeowZone - Paws Off, Stay Close.png", "MeowZone - Double Trouble v5.png", "Purranormal Halloween Special.png", "MeowZone - Seven Seas, Nine Lives v3.png"]);
+const coverPath = name => 'Art/Covers/' + encodeURIComponent(name) + (panoramicCovers.has(name) ? '?v=panorama20261231' : '');
 const songPath = name => 'Songs/' + encodeURIComponent(name);
 const player = document.querySelector('.audio-player');
 const audio = player?.querySelector('audio');

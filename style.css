@@ -72,3 +72,7 @@
 .issue-form select,.issue-form textarea{width:100%;padding:11px;border:1px solid #704597;background:#170b29;color:white;font:inherit}
 .issue-status{min-height:1.5em}
 @media(max-width:700px){.listening-grid{grid-template-columns:1fr;gap:12px;padding:15px}.listening-art{width:100%;max-width:none}.listening-art img{max-height:42dvh}.modal-player{margin-top:10px}.issue-button{right:8px;bottom:8px;padding:9px;font-size:10px}.with-player .issue-button{bottom:75px}}
+
+/* Keep panoramas fully visible in existing cover slots without layout changes. */
+.release-strip img,.cover-card img,.music-intro img,.song-row img,.audio-player img{object-fit:contain;background:#090514}
+.release-strip img,.music-intro img{aspect-ratio:16/9}
